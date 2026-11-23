@@ -205,21 +205,6 @@ export const ServicesSchema = {
           serviceType: 'Human Resources',
         },
       },
-      {
-        '@type': 'Offer',
-        itemOffered: {
-          '@type': 'Service',
-          name: 'Branding and Awareness',
-          description:
-            'Ned Karlovich leads the IFT creative branding studio, Acid. The studio works with startups to deploy high-impact campaigns, raising brand awareness within web3 and beyond.',
-          serviceType: 'Marketing & Branding',
-          provider: {
-            '@type': 'Organization',
-            name: 'Acid',
-            url: 'https://acid.info/',
-          },
-        },
-      },
     ],
   },
 }

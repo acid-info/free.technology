@@ -83,16 +83,6 @@ export async function getStaticProps() {
       description:
         'Our PeopleOps department ensures that our startups have the most valuable asset they need — highly engaged and productive contributors — to focus on developing and supporting the innovations we incubate. The team of seven handles talent scouting, recruiting, onboarding, travel, administrative support, and other initiatives to keep those working with us happy, engaged, and productive.',
     },
-    {
-      id: '5',
-      title: 'Branding and awareness',
-      description:
-        'Ned Karlovich draws on experience as Creative Director at Nike Inc, Magic Leap and R/GA to lead the IFT’s creative branding studio, Acid. The studio works with our startups to deploy high-impact campaigns, raising brand awareness among their target markets both within the web3 ecosystem and beyond it. IFT startups enjoy full access to the studio, which comprises marketing, digital communications, design, web development, and events management specialists.',
-      button: {
-        text: 'Discover Acid',
-        url: 'https://acid.info/',
-      },
-    },
   ]
 
   return {
